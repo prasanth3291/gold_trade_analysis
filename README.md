@@ -144,3 +144,4 @@ Zambia’s mining industry faces several challenges:
 1. **Mono-dependency on Copper**: The economy’s reliance on copper has stunted growth in other sectors like gold.
 2. **Lack of Refining Infrastructure**: Gold is exported unrefined, complicating its valuation.
 3. **Inconsistent Fiscal Policies**: Frequent changes in mining taxes discourage long-term investment.
+### End of the description
